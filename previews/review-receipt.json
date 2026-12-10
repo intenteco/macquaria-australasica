@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.06224999949336052,
+      0.1982399970293045,
+      0.25196000933647156
+    ],
+    "bounds_min": [
+      -0.06224999949336052,
+      0.0013500000350177288,
+      -0.1679999977350235
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.6776636242866516,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.09979499876499176,
+      0.04198000580072403
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 25,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.6776636242866516,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13932,
+    "vertex_count": 7052,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 217280,
+    "path": "\\\\?\\C:\\github\\eco-intent\\macquaria-australasica\\dist\\macquaria-australasica.10d",
+    "sha256": "535dfc45ed3d4a125c24fb3c3b565ce80146d0d8e9d23dc06946e4862796af5e"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 148794,
+      "camera_distance_applied": 0.6776636242866516,
+      "camera_distance_requested": 0.6776636242866516,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.09979499876499176,
+        0.04198000580072403
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "b36ec74d97466ffc226ef4eee8683b3280a534d124917171013aee03c21e7a98",
+      "width": 2048
+    },
+    {
+      "bytes": 137454,
+      "camera_distance_applied": 0.6776636242866516,
+      "camera_distance_requested": 0.6776636242866516,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.09979499876499176,
+        0.04198000580072403
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "5f2e9ab0ca4a16d0722457a702ab64d6e99365b3d5b21f89c7a8e255d28c800c",
+      "width": 2048
+    },
+    {
+      "bytes": 101358,
+      "camera_distance_applied": 0.6776636242866516,
+      "camera_distance_requested": 0.6776636242866516,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.09979499876499176,
+        0.04198000580072403
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "87361e16b86026d32f6405c52359e6bb5b802be826b8ea83b562f8afcb8a6cae",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "macquaria-australasica",
+  "inspected_by_generator": false
+}
