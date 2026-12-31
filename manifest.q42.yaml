@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/macquaria-australasica"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica"
 "@type": "HypermediaAssetManifest"
 name: "macquaria-australasica"
 slug: "macquaria-australasica"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:4b57810d1cf08b4e78c8de0b3fa894f99119d6052f6fbd653c76ab9472c8034b"
   pre_upgrade_sha256: "4b57810d1cf08b4e78c8de0b3fa894f99119d6052f6fbd653c76ab9472c8034b"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0622, 0.0014, -0.168]
+  aabb_max_m: [0.0622, 0.1982, 0.252]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

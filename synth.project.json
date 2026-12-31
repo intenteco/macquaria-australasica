@@ -3,7 +3,7 @@
   "name": "macquaria-australasica",
   "domain": "biosphere",
   "work_packet": "TW-24",
-  "entity_iri": "https://ecopunk.org/entity/taxa/macquaria-australasica",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica",
   "entry_source": "source/macquaria-australasica.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

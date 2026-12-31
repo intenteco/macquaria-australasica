@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 217280,
-    "path": "\\\\?\\C:\\github\\eco-intent\\macquaria-australasica\\dist\\macquaria-australasica.10d",
+    "path": "\\/?/<workspace>/eco-intent/macquaria-australasica/dist/macquaria-australasica.10d",
     "sha256": "535dfc45ed3d4a125c24fb3c3b565ce80146d0d8e9d23dc06946e4862796af5e"
   },
   "textures": {

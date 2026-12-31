@@ -1,9 +1,9 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/macquaria-australasica> a eco:FishSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica> a eco:FishSpecimen ;
     dct:title "Macquarie perch" ;
     dwc:scientificName "Macquaria australasica" ;
     dwc:vernacularName "Macquarie perch" ;
@@ -16,7 +16,7 @@
     eco:buoyancySpecificGravity "1.0"^^xsd:decimal ;
     eco:safeDistanceM "4.0"^^xsd:decimal ;
     eco:nonViolent true ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/macquaria-australasica#socket_ground_contact> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/macquaria-australasica#socket_gaze> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/macquaria-australasica#socket_jaw_or_gill> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/macquaria-australasica#socket_inspect> .
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica#socket_ground_contact> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica#socket_gaze> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/macquaria-australasica#socket_inspect> .
