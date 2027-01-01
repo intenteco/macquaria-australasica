@@ -19,7 +19,7 @@
       0.09979499876499176,
       0.04198000580072403
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 25,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 13932,
     "vertex_count": 7052,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 217280,
-    "path": "\\/?/<workspace>/eco-intent/macquaria-australasica/dist/macquaria-australasica.10d",
-    "sha256": "535dfc45ed3d4a125c24fb3c3b565ce80146d0d8e9d23dc06946e4862796af5e"
+    "bytes": 2046336,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\macquaria-australasica\\subd\\export\\macquaria-australasica-pbr.10d",
+    "sha256": "205eaaedcec0728fc1f1cdeee5a382611badd6c2ce09ff57dea7d83f767ea531"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 148794,
+      "bytes": 4860291,
       "camera_distance_applied": 0.6776636242866516,
       "camera_distance_requested": 0.6776636242866516,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "b36ec74d97466ffc226ef4eee8683b3280a534d124917171013aee03c21e7a98",
+      "sha256": "25f26cf2b7941c2001bfb58cd40024a1bc3aaba4a9080c568bcde8b90bee8690",
       "width": 2048
     },
     {
-      "bytes": 137454,
+      "bytes": 4779786,
       "camera_distance_applied": 0.6776636242866516,
       "camera_distance_requested": 0.6776636242866516,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "5f2e9ab0ca4a16d0722457a702ab64d6e99365b3d5b21f89c7a8e255d28c800c",
+      "sha256": "b4cc5e36856776958a3cc344a1df0a13b64bc76884681638e7befbc164fd188e",
       "width": 2048
     },
     {
-      "bytes": 101358,
+      "bytes": 4771447,
       "camera_distance_applied": 0.6776636242866516,
       "camera_distance_requested": 0.6776636242866516,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "87361e16b86026d32f6405c52359e6bb5b802be826b8ea83b562f8afcb8a6cae",
+      "sha256": "5e27a00345a876ff57aea0beb91a9fb43e296c1d7e2b9786baa35f44fccd8be1",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-24",
-  "slug": "macquaria-australasica",
-  "inspected_by_generator": false
+  ]
 }
