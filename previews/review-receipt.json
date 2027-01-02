@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1363520,
-    "path": "\\\\?\\C:\\github\\eco-intent\\macquaria-australasica\\dist\\macquaria-australasica-pbr.10d",
+    "path": "macquaria-australasica/dist/macquaria-australasica-pbr.10d",
     "sha256": "138b6994d7c2ad9056b8a79f73e1078d2acd3bbdacf93f0219d3848ee9251032"
   },
   "textures": {
     "asset_key": "outputs/macquaria-australasica-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\macquaria-australasica\\dist\\macquaria-australasica.hmc",
+    "hmc_path": "macquaria-australasica/dist/macquaria-australasica.hmc",
     "hmc_sha256": "29f6448da87907013a2ec206fed964adfb3363f8f235ebabb97b7db2d92e3502",
     "requested": 2,
     "resident": 2
